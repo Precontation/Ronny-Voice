@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived — moved to [Codeberg](https://codeberg.org/Precontation/Ronny-Voice)**
+
 # Ronny Voice
 
 An open-source, private, and AI-powered voice assistant for the 2026 Invention Convention.
